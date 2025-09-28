@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="1.0" xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx"
+	xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata" xmlns:sap="http://www.sap.com/Protocols/SAPData">
+	<edmx:DataServices m:DataServiceVersion="2.0">
+		<Schema Namespace="ZFI_NCB_SNB_BANK_IN_SRV" xml:lang="en" sap:schema-version="1" xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+			<EntityType Name="NotificationDetail" sap:content-version="1">
+				<Key>
+					<PropertyRef Name="NotifId"/>
+				</Key>
+				<Property Name="NotifId" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Notification ID"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="TranRef" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Trans Ref" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="UtiRefNo" Type="Edm.String" Nullable="false" MaxLength="40" sap:unicode="false" sap:label="UTI Ref No" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="TranType" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Transcation Type"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="RemitterId" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Remitter Identifier"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="AccountNo" Type="Edm.String" Nullable="false" MaxLength="16" sap:unicode="false" sap:label="Account Identificati"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="AcctIban" Type="Edm.String" Nullable="false" MaxLength="24" sap:unicode="false" sap:label="Virtual IBAN"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="DateTime" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Date Time" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="ValueDate" Type="Edm.String" Nullable="false" MaxLength="6" sap:unicode="false" sap:label="Value Date" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="Currency" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Currency" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="ForexVal" Type="Edm.String" Nullable="false" MaxLength="17" sap:unicode="false" sap:label="Forex" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="AmountVal" Type="Edm.String" Nullable="false" MaxLength="17" sap:unicode="false" sap:label="Amount" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="FeeVal" Type="Edm.String" Nullable="false" MaxLength="17" sap:unicode="false" sap:label="NetFee" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="VatFee" Type="Edm.String" Nullable="false" MaxLength="17" sap:unicode="false" sap:label="NetVAT" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="BicCdInfo" Type="Edm.String" Nullable="false" MaxLength="100" sap:unicode="false" sap:label="SWIFT/BIC Code"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="RemiterInfo" Type="Edm.String" Nullable="false" MaxLength="100" sap:unicode="false" sap:label="Remittance Info"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="PaymtDetail" Type="Edm.String" Nullable="false" MaxLength="100" sap:unicode="false" sap:label="Payment Details"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="TranDesc" Type="Edm.String" Nullable="false" MaxLength="100" sap:unicode="false" sap:label="Transaction Descr"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="SenderInfo" Type="Edm.String" Nullable="false" MaxLength="100" sap:unicode="false" sap:label="Send-Rec Info"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="NotfType" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Notification Type"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="ReceiverInfo" Type="Edm.String" Nullable="false" MaxLength="14" sap:unicode="false" sap:label="Receiver Information"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="TxnCode" Type="Edm.String" Nullable="false" MaxLength="6" sap:unicode="false" sap:label="Transaction Code"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="VirtualAlias" Type="Edm.String" Nullable="false" MaxLength="75" sap:unicode="false" sap:label="VirtualAcc Alias Nam"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="SourceAcct" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Source Account"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="DestinationAcct" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Destination Account"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="TranDesc1" Type="Edm.String" Nullable="false" MaxLength="60" sap:unicode="false" sap:label="Transcation Desc 1"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="RefNo" Type="Edm.String" Nullable="false" MaxLength="50" sap:unicode="false" sap:label="Transcation Reference 1"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="UrefNatId" Type="Edm.String" Nullable="false" MaxLength="24" sap:unicode="false" sap:label="National ID"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="UrefMskdCardNo" Type="Edm.String" Nullable="false" MaxLength="19" sap:unicode="false" sap:label="Mask Card No"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="UrefRefNo" Type="Edm.String" Nullable="false" MaxLength="30" sap:unicode="false" sap:label="Unique Ref No"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="UrefCardHoldName" Type="Edm.String" Nullable="false" MaxLength="30" sap:unicode="false" sap:label="Unq Card Holder Name"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="FiDocument" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Document Number"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="FiYear" Type="Edm.String" Nullable="false" MaxLength="4" sap:unicode="false" sap:label="Fiscal Year" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="ZwiId" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="Work Item ID" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="Status" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Status" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="CurrentApproval" Type="Edm.String" Nullable="false" MaxLength="3" sap:unicode="false" sap:label="Level"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L1Status" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Approver Status"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L1User" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="User Name" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L1AssDate" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Created on"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L1AssTime" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Time" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L1AppDate" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Created on"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L1AppTime" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Time" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L2Status" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Approver Status"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L2User" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="User Name" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L2AssDate" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Created on"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L2AssTime" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Time" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L2AppDate" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Created on"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L2AppTime" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Time" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L3Status" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Approver Status"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L3User" Type="Edm.String" Nullable="false" MaxLength="12" sap:unicode="false" sap:label="User Name" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L3AssDate" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Created on"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L3AssTime" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Time" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L3AppDate" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Created on"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="L3AppTime" Type="Edm.String" Nullable="false" MaxLength="8" sap:unicode="false" sap:label="Time" sap:creatable="false"
+					sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="DigitalSign" Type="Edm.String" Nullable="false" MaxLength="1" sap:unicode="false" sap:label="Single-Character Flag"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+			</EntityType>
+			<EntityType Name="Signature" sap:content-version="1">
+				<Key>
+					<PropertyRef Name="NotifId"/>
+				</Key>
+				<Property Name="NotifId" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:creatable="false" sap:updatable="false"
+					sap:sortable="false" sap:filterable="false"/>
+			</EntityType>
+			<EntityType Name="Comments" sap:content-version="1">
+				<Key>
+					<PropertyRef Name="NotifId"/>
+				</Key>
+				<Property Name="NotifId" Type="Edm.String" Nullable="false" MaxLength="10" sap:unicode="false" sap:label="Notification ID"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="Commentsl1" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Comments"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="Commentsl2" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Comments"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+				<Property Name="Commentl3s" Type="Edm.String" Nullable="false" MaxLength="255" sap:unicode="false" sap:label="Comments"
+					sap:creatable="false" sap:updatable="false" sap:sortable="false" sap:filterable="false"/>
+			</EntityType>
+			<EntityContainer Name="ZFI_NCB_SNB_BANK_IN_SRV_Entities" m:IsDefaultEntityContainer="true" sap:supported-formats="atom json xlsx">
+				<EntitySet Name="NotificationDetailSet" EntityType="ZFI_NCB_SNB_BANK_IN_SRV.NotificationDetail" sap:creatable="false" sap:updatable="false"
+					sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+				<EntitySet Name="SignatureSet" EntityType="ZFI_NCB_SNB_BANK_IN_SRV.Signature" sap:creatable="false" sap:updatable="false"
+					sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+				<EntitySet Name="CommentsSet" EntityType="ZFI_NCB_SNB_BANK_IN_SRV.Comments" sap:creatable="false" sap:updatable="false"
+					sap:deletable="false" sap:pageable="false" sap:content-version="1"/>
+			</EntityContainer>
+			<atom:link rel="self" href="http://gwdev.gbc.sa:8047/sap/opu/odata/sap/ZFI_NCB_SNB_BANK_IN_SRV/$metadata"
+				xmlns:atom="http://www.w3.org/2005/Atom"/>
+			<atom:link rel="latest-version" href="http://gwdev.gbc.sa:8047/sap/opu/odata/sap/ZFI_NCB_SNB_BANK_IN_SRV/$metadata"
+				xmlns:atom="http://www.w3.org/2005/Atom"/>
+		</Schema>
+	</edmx:DataServices>
+</edmx:Edmx>

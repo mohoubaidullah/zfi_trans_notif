@@ -1,0 +1,119 @@
+<mvc:View controllerName="zfi_ncb.zfi_trans_notif.controller.View1" xmlns:mvc="sap.ui.core.mvc" displayBlock="true" xmlns="sap.m"
+	xmlns:f="sap.ui.layout.form" xmlns:core="sap.ui.core" xmlns:u="sap.ui.unified">
+	<Shell id="shell">
+		<NavContainer id="wizardNavContainer">
+			<pages>
+				<Page id="wizardContentPage" showHeader="false" title="Transcation Notification">
+					<content>
+						<VBox class="sapUiSmallMargin">
+							<f:SimpleForm id="SimpleFormChange354" editable="true" layout="ResponsiveGridLayout"
+								title="Transcation Notification - {/NotifId} - {/Customer}" labelSpanXL="3" labelSpanL="3" labelSpanM="3" labelSpanS="12"
+								adjustLabelSpan="false" emptySpanXL="4" emptySpanL="4" emptySpanM="4" emptySpanS="0" columnsXL="1" columnsL="1" columnsM="1"
+								singleContainerFullSize="false">
+								<f:content>
+									<Label id="idLblCustomerName" text="Customer Name"/>
+									<Text id="idCustomerName" text="{/CustomerName}"/>
+									<Label text="Sales Office"/>
+									<Text id="idSalesOffice" text="{/SalesOffice}"/>
+									<Label text="Channel"/>
+									<Text id="idChannel" text="{/Channel}"/>
+									<Label text="Transaction Reference"/>
+									<Text id="idTranRef" text="{/TranRef}"/>
+									<Label text="UTI Reference No."/>
+									<Text id="idUtiRefNo" text="{/UtiRefNo}"/>
+									<Label text="Transcation Type"/>
+									<Text id="idTranType" text="{/TranType}"/>
+									<Label text="Remitter Id"/>
+									<Text id="idRemitterId" text="{/RemitterId}"/>
+									<Label text="Account No"/>
+									<Text id="idAccountNo" text="{/AccountNo}"/>
+									<Label text="IBAN"/>
+									<Text id="idAcctIban" text="{/AcctIban}"/>
+									<Label text="Date and Time"/>
+									<Text id="idDateTime" text="{/DateTime}"/>
+									<Label text="Value Date"/>
+									<Text id="idValueDate" text="{/ValueDate}"/>
+									<Label text="Amount"/>
+									<Text id="idAmountVal" text="{/AmountVal} {/Currency}"/>
+									<!--<Text id="idCurrency" text="{/Currency}"/>-->
+									<Label text="Forex Value"/>
+									<Text id="idForexVal" text="{/ForexVal}"/>
+									<Label text="Net Fee"/>
+									<Text id="idFeeVal" text="{/FeeVal} {/Currency}"/>
+									<Label text="VAT Fee"/>
+									<Text id="idVatFee" text="{/VatFee} {/Currency}"/>
+									<Label text="SWIFT/BIC Code"/>
+									<Text id="idBicCdInfo" text="{/BicCdInfo}"/>
+									<Label text="Notification Type"/>
+									<Text id="idNotfType" text="{/NotfType}"/>
+									<Label text="Transaction Destination"/>
+									<Text id="idReceiverInfo" text="{/ReceiverInfo}"/>
+									<Label text="Transaction Code"/>
+									<Text id="idTxnCode" text="{/TxnCode}"/>
+									<Label text="Virtual Account Alias Name"/>
+									<Text id="idVirtualAlias" text="{/VirtualAlias}"/>
+									<Label text="Source Account"/>
+									<Text id="idSourceAcct" text="{/SourceAcct}"/>
+									<Label text="Destination Account"/>
+									<Text id="idDestinationAcct" text="{/DestinationAcct}"/>
+									<Label text="Transaction Desc 2"/>
+									<Text id="idTranDesc1" text="{/TranDesc1}"/>
+									<Label text="Reference No"/>
+									<Text id="idRefNo" text="{/RefNo}"/>
+									<Label text="National ID"/>
+									<Text id="idUrefNatId" text="{/UrefNatId}"/>
+									<Label text="Mask Card No"/>
+									<Text id="idUrefMskdCardNo" text="{/UrefMskdCardNo}"/>
+									<Label text="Unique Ref No"/>
+									<Text id="idUrefRefNo" text="{/UrefRefNo}"/>
+									<Label text="Card Holder Name"/>
+									<Text id="idUrefCardHoldName" text="{/UrefCardHoldName}"/>
+									<!--100-->
+									<Label text="Remiter Info"/>
+									<TextArea id="idRemiterInfo" value="{/RemiterInfo}" enabled="false"/>
+									<!--100-->
+									<Label text="Payment Detail"/>
+									<TextArea id="idPaymtDetail" value="{/PaymtDetail}" enabled="false"/>
+									<!--100-->
+									<Label text="Transcation Desc"/>
+									<TextArea id="idTranDesc" value="{/TranDesc}" enabled="false"/>
+									<!--100-->
+									<Label text="Sender Info"/>
+									<TextArea id="idSenderInfo" value="{/SenderInfo}" enabled="false"/>
+									<Label text="Status"/>
+									<Text id="idStatus" text="{ path: '/Status', formatter: '.formatterStatus' }"/>
+								</f:content>
+							</f:SimpleForm>
+						</VBox>
+						<VBox class="sapUiSmallMargin" id="iCommentsBox">
+							<f:SimpleForm id="idCommentsAll" editable="true" layout="ResponsiveGridLayout" title="" labelSpanXL="4" labelSpanL="4" labelSpanM="12"
+								labelSpanS="12" adjustLabelSpan="false" emptySpanXL="0" emptySpanL="0" emptySpanM="0" emptySpanS="0" columnsXL="2" columnsL="2" columnsM="1"
+								backgroundDesign="Solid" singleContainerFullSize="true">
+								<f:content>
+									<core:Title text="Comments"/>
+									<Label text="Approver Level 1"/>
+									<TextArea value="{/Commentsl1}" id="idCommentsL1" growing="true" width="100%" maxLength="250" enabled="{localModel>/CommentL1}"/>
+									<Label text="Approver Level 2"/>
+									<TextArea value="{/Commentsl2}" id="idCommentsL2" growing="true" width="100%" maxLength="250" enabled="{localModel>/CommentL2}"/>
+									<core:Title text=""/>
+									<Label text="Approver Level 3-Final"/>
+									<TextArea value="{/Commentl3s}" id="idCommentsL3" growing="true" width="100%" maxLength="250" enabled="{localModel>/CommentL3}"/>
+									<Label/>
+									<!--<Button id="idBtnSaveComment" text="Save Comments" press="onSaveComments"/>-->
+									<!--<Button id="idBtnSignature" text="Digital Signature" press="onSignature"/>-->
+								</f:content>
+							</f:SimpleForm>
+						</VBox>
+					</content>
+					<footer>
+						<Toolbar>
+							<ToolbarSpacer/>
+							<Button id="idBtnSaveComment" type="Emphasized" text="Save Comments" press="onSaveComments"/>
+							<Button id="idBtnSignature" type="Accept" text="Digital Sign" press="onSignature"/>
+						</Toolbar>
+					</footer>
+				</Page>
+			</pages>
+		</NavContainer>
+	</Shell>
+</mvc:View>
